@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{400ccc97-e9fa-4818-a39c-1be940fd36d1}">
+		<property name="name">
+			<value>SpaceshipDistance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{39db202f-a98e-40e0-8805-138d383934c9}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{bf8d0760-ce73-4846-a167-90a14b007fed}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{bf8d0760-ce73-4846-a167-90a14b007fed}">
+		<property name="parameterType">
+			<value>10</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{9e2dd43f-cb4c-4cfb-ab3f-6bc8fbb128b1}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{9e2dd43f-cb4c-4cfb-ab3f-6bc8fbb128b1}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.15999999642372131</value>
+		</property>
+	</object>
+</objects>

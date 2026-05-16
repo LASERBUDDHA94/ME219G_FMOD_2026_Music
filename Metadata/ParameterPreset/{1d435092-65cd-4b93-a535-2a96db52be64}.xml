@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{1d435092-65cd-4b93-a535-2a96db52be64}">
+		<property name="name">
+			<value>FadeOut</value>
+		</property>
+		<relationship name="folder">
+			<destination>{39db202f-a98e-40e0-8805-138d383934c9}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{13a32fa2-07cd-49a2-b2f4-bc5e6bba1462}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{13a32fa2-07cd-49a2-b2f4-bc5e6bba1462}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{f344849b-8f74-479f-81e0-e7b1e87ad6f4}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{f344849b-8f74-479f-81e0-e7b1e87ad6f4}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.19999998807907104</value>
+		</property>
+	</object>
+</objects>
