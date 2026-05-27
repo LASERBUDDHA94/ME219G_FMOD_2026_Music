@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{a0b37257-f4cc-4e96-8131-92f040aced76}">
+	<object class="AudioFile" id="{7dd40f55-53f5-4cbb-a4ec-e4960bac3972}">
 		<property name="assetPath">
-			<value>Music/Themes/WorldMusic2/WorldMusic2Groove1.wav</value>
-		</property>
-		<property name="isStreaming">
-			<value>true</value>
+			<value>Music/Themes/WorldMusic2/WorldMusic2PadOutro.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

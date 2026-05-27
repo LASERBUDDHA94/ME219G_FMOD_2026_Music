@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{bfeadc2c-ff1e-472d-91b1-f45a4b1d57d0}">
+	<object class="AudioFile" id="{b4e0ffa1-2055-432c-95ee-2d8a000fa55a}">
 		<property name="assetPath">
-			<value>Music/Themes/WorldMusic2/WorldMusic2IntroB96bpm.wav</value>
-		</property>
-		<property name="isStreaming">
-			<value>true</value>
+			<value>Music/Themes/WorldMusic2/WorldMusic2DrumOutro96bpm.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
@@ -14,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>40</value>
+			<value>22.5</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{87141b2c-14ae-4bd0-b17b-6338c22d2609}</destination>
