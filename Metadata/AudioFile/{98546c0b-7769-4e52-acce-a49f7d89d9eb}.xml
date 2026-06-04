@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{98546c0b-7769-4e52-acce-a49f7d89d9eb}">
 		<property name="assetPath">
-			<value>Music/Themes/WorldMusic2/WorldMusic2Groove1.wav</value>
+			<value>Music/Themes/WorldMusic2/Old/WorldMusic2Groove1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
