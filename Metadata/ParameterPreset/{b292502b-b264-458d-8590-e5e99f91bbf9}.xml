@@ -12,18 +12,19 @@
 		</relationship>
 	</object>
 	<object class="GameParameter" id="{8956362d-7d19-467b-99bc-63bb5927cb7b}">
-		<property name="parameterType">
-			<value>2</value>
-		</property>
-		<property name="maximum">
-			<value>2</value>
-		</property>
-		<property name="enumerationLabels">
-			<value>1</value>
-			<value>2</value>
-		</property>
 		<property name="initialValue">
 			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{2b4f3434-9145-4038-9986-f4f631159f39}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{2b4f3434-9145-4038-9986-f4f631159f39}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.25</value>
 		</property>
 	</object>
 </objects>

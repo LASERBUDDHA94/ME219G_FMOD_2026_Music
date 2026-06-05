@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}">
+		<property name="color">
+			<value>Purple</value>
+		</property>
+		<property name="name">
+			<value>MusicThemes</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{8347c93e-8a6a-4e71-b3fd-fcba05ae716a}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{7d91b600-f053-4a20-863f-346572fd6713}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{60c094e6-c370-4a90-85af-66acad19924a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{8347c93e-8a6a-4e71-b3fd-fcba05ae716a}">
+		<relationship name="effects">
+			<destination>{6dc80a7d-4549-4593-a22c-bfb19e9fb23c}</destination>
+			<destination>{130be6f3-f4ce-49e0-a120-1ac7b0265c6d}</destination>
+			<destination>{9559a307-5513-49d0-b13a-30091b8e18e1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{7d91b600-f053-4a20-863f-346572fd6713}" />
+	<object class="MixerBusFader" id="{6dc80a7d-4549-4593-a22c-bfb19e9fb23c}" />
+	<object class="CompressorEffect" id="{130be6f3-f4ce-49e0-a120-1ac7b0265c6d}">
+		<property name="threshold">
+			<value>-27</value>
+		</property>
+		<relationship name="sidechains">
+			<destination>{977f92f0-ac4e-4542-a80d-ec37d154ea90}</destination>
+		</relationship>
+	</object>
+	<object class="ThreeEQEffect" id="{9559a307-5513-49d0-b13a-30091b8e18e1}" />
+</objects>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Snapshot" id="{1f5b293c-cfcf-462c-a582-99454cf634cb}">
+		<property name="name">
+			<value>GameOverFade</value>
+		</property>
+		<property name="behavior">
+			<value>1</value>
+		</property>
+		<relationship name="mixer">
+			<destination>{cf6fa574-15a6-418b-a5cd-cd7d92939021}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{7e39b78b-99b3-42cf-abc7-032282ae9bea}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{773f6d04-0c06-4054-b48a-40c362d20a6c}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{ac10f63b-2190-4e47-8374-54fd8f80d6d4}</destination>
+		</relationship>
+		<relationship name="snapshotMasterTrack">
+			<destination>{17eb076a-1d5e-41e0-8cfa-b5d0f8fd726e}</destination>
+		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{39ce1ff1-fac2-4900-8263-a5eb7c390f98}</destination>
+			<destination>{f42ca5fe-c28f-49c6-b98f-08fe0342f5c1}</destination>
+			<destination>{4bb4162b-a5dd-4ef0-a824-fae61586aa74}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{62e81e68-f41d-4311-9bf4-9467a1d966ab}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{7e39b78b-99b3-42cf-abc7-032282ae9bea}">
+		<relationship name="modulators">
+			<destination>{d11ca859-9ab6-41c1-9eb2-bbdf1c71354a}</destination>
+		</relationship>
+	</object>
+	<object class="MarkerTrack" id="{773f6d04-0c06-4054-b48a-40c362d20a6c}" />
+	<object class="Timeline" id="{ac10f63b-2190-4e47-8374-54fd8f80d6d4}" />
+	<object class="SnapshotMasterTrack" id="{17eb076a-1d5e-41e0-8cfa-b5d0f8fd726e}" />
+	<object class="SnapshotProperty" id="{39ce1ff1-fac2-4900-8263-a5eb7c390f98}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-20</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{d85a4f6e-69d1-40bd-920e-58e4cf40e75e}</destination>
+		</relationship>
+		<relationship name="automatableObject">
+			<destination>{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{f42ca5fe-c28f-49c6-b98f-08fe0342f5c1}">
+		<property name="propertyName">
+			<value>midGain</value>
+		</property>
+		<property name="value">
+			<value>-24.5</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{9559a307-5513-49d0-b13a-30091b8e18e1}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{4bb4162b-a5dd-4ef0-a824-fae61586aa74}">
+		<property name="propertyName">
+			<value>highGain</value>
+		</property>
+		<property name="value">
+			<value>-42</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{9559a307-5513-49d0-b13a-30091b8e18e1}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{62e81e68-f41d-4311-9bf4-9467a1d966ab}">
+		<relationship name="mixerStrip">
+			<destination>{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}</destination>
+		</relationship>
+	</object>
+	<object class="ADSRModulator" id="{d11ca859-9ab6-41c1-9eb2-bbdf1c71354a}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>snapshotIntensity</value>
+		</property>
+		<property name="attackTime">
+			<value>2000</value>
+		</property>
+		<property name="attackShape">
+			<value>-0.463001132</value>
+		</property>
+		<property name="peakValue">
+			<value>100</value>
+		</property>
+		<property name="sustainValue">
+			<value>100</value>
+		</property>
+		<property name="releaseTime">
+			<value>3000</value>
+		</property>
+	</object>
+	<object class="SeekModulator" id="{d85a4f6e-69d1-40bd-920e-58e4cf40e75e}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>value</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.19999998807907104</value>
+		</property>
+	</object>
+</objects>

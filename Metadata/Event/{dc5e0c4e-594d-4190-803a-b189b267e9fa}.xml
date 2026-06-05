@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{dc5e0c4e-594d-4190-803a-b189b267e9fa}">
-		<property name="note" />
 		<property name="color">
 			<value>Purple</value>
 		</property>
@@ -12,7 +11,7 @@
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{72f58b16-1c4a-40fc-bf4c-4d5e817bffbf}</destination>
+			<destination>{f4073987-e480-4ef3-82ec-2801782770b0}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{ebbbaa83-b337-4d79-ba61-f9ada3c81080}</destination>
@@ -75,7 +74,7 @@
 			<destination>{ecfae580-ce8b-48c8-9f10-ac8d8077dc4a}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0d701ae7-c4e0-424c-aa96-fccddccd5f44}</destination>
+			<destination>{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{f5355437-1b83-42a8-8545-0d792c51454b}" />

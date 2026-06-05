@@ -11,7 +11,7 @@
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{72f58b16-1c4a-40fc-bf4c-4d5e817bffbf}</destination>
+			<destination>{f4073987-e480-4ef3-82ec-2801782770b0}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{35808059-69c7-4937-90e9-9e10e45d2da4}</destination>
@@ -73,7 +73,7 @@
 			<destination>{1d05eeb5-8a46-40f0-9be0-70f482b1d162}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0d701ae7-c4e0-424c-aa96-fccddccd5f44}</destination>
+			<destination>{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{79a36a48-7b2b-4561-b64b-1f6c0168af1a}" />

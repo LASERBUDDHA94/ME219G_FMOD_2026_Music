@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{07427f1f-0093-4639-856a-3b8303aeffd5}">
+		<property name="name">
+			<value>Stingers</value>
+		</property>
+		<relationship name="folder">
+			<destination>{39db202f-a98e-40e0-8805-138d383934c9}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{30fda1e8-78d4-4448-8781-f88bfa6c9b93}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{30fda1e8-78d4-4448-8781-f88bfa6c9b93}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>4</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Empty</value>
+			<value>Boxfall</value>
+			<value>Key</value>
+			<value>Key2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

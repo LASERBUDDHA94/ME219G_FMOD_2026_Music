@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{3fa144ae-c6f3-4987-9ae6-1c05a0e6c19e}">
+		<property name="color">
+			<value>Purple</value>
+		</property>
+		<property name="name">
+			<value>MusicStingers</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{80c3b669-55c2-42a4-9e7b-d17e2fad1a4e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{a7bca5bd-4127-4f24-9572-0b8a84073f5f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{60c094e6-c370-4a90-85af-66acad19924a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{80c3b669-55c2-42a4-9e7b-d17e2fad1a4e}">
+		<relationship name="effects">
+			<destination>{63dd0f67-1a6a-4078-b117-30471b4b7ae7}</destination>
+			<destination>{977f92f0-ac4e-4542-a80d-ec37d154ea90}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{a7bca5bd-4127-4f24-9572-0b8a84073f5f}" />
+	<object class="MixerBusFader" id="{63dd0f67-1a6a-4078-b117-30471b4b7ae7}" />
+	<object class="Sidechain" id="{977f92f0-ac4e-4542-a80d-ec37d154ea90}">
+		<property name="level">
+			<value>7</value>
+		</property>
+	</object>
+</objects>
