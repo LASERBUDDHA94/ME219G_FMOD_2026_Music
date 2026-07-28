@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Snapshot" id="{1f5b293c-cfcf-462c-a582-99454cf634cb}">
+		<property name="note">
+			<value>En snapshot som duckar volymen för MusicThemes medan GameOverStinger spelas, samt ändrar EQ:n för MusicThemes-gruppen.</value>
+		</property>
 		<property name="name">
 			<value>GameOverFade</value>
 		</property>
@@ -26,9 +29,15 @@
 			<destination>{39ce1ff1-fac2-4900-8263-a5eb7c390f98}</destination>
 			<destination>{f42ca5fe-c28f-49c6-b98f-08fe0342f5c1}</destination>
 			<destination>{4bb4162b-a5dd-4ef0-a824-fae61586aa74}</destination>
+			<destination>{d10f87e1-e760-438d-b81c-81216b48c490}</destination>
+			<destination>{454ab081-6b89-45f3-ad79-bd8680ef0c92}</destination>
+			<destination>{061b155d-b26a-45c9-8394-c19e1d998bed}</destination>
 		</relationship>
 		<relationship name="snapshotTracks">
 			<destination>{62e81e68-f41d-4311-9bf4-9467a1d966ab}</destination>
+			<destination>{3b003430-5a4b-4bb7-b98f-8a4338ef4212}</destination>
+			<destination>{d022ed64-2ff4-47d1-9b2c-eafc688cbbdf}</destination>
+			<destination>{f6e53771-1884-45ec-86d2-0785629030ce}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{7e39b78b-99b3-42cf-abc7-032282ae9bea}">
@@ -75,9 +84,57 @@
 			<destination>{9559a307-5513-49d0-b13a-30091b8e18e1}</destination>
 		</relationship>
 	</object>
+	<object class="SnapshotProperty" id="{d10f87e1-e760-438d-b81c-81216b48c490}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{180ce474-e8a7-4adf-b684-b9c4ff83aaab}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{454ab081-6b89-45f3-ad79-bd8680ef0c92}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{6803010b-461b-4314-90ab-26ae0426258f}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{061b155d-b26a-45c9-8394-c19e1d998bed}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{8baf7cb2-37f2-4a6e-a6bd-33eadbe98e5b}</destination>
+		</relationship>
+	</object>
 	<object class="SnapshotTrack" id="{62e81e68-f41d-4311-9bf4-9467a1d966ab}">
 		<relationship name="mixerStrip">
 			<destination>{96c446c2-a4e0-4cb3-8a1a-59aeaae5f6ba}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{3b003430-5a4b-4bb7-b98f-8a4338ef4212}">
+		<relationship name="mixerStrip">
+			<destination>{180ce474-e8a7-4adf-b684-b9c4ff83aaab}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{d022ed64-2ff4-47d1-9b2c-eafc688cbbdf}">
+		<relationship name="mixerStrip">
+			<destination>{6803010b-461b-4314-90ab-26ae0426258f}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{f6e53771-1884-45ec-86d2-0785629030ce}">
+		<relationship name="mixerStrip">
+			<destination>{8baf7cb2-37f2-4a6e-a6bd-33eadbe98e5b}</destination>
 		</relationship>
 	</object>
 	<object class="ADSRModulator" id="{d11ca859-9ab6-41c1-9eb2-bbdf1c71354a}">

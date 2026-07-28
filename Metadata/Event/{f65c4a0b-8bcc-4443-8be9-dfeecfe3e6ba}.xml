@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{f65c4a0b-8bcc-4443-8be9-dfeecfe3e6ba}">
+		<property name="note">
+			<value>Themet för menyn.
+
+Enkelt loopande theme. (jag skulle ha gjort något bättre med hur det loopar)</value>
+		</property>
 		<property name="color">
 			<value>Purple</value>
 		</property>
@@ -121,7 +126,7 @@
 	<object class="MixerBusPanner" id="{f04c1a55-7b2e-4e4f-8ab6-16a102122dc6}" />
 	<object class="SingleSound" id="{ed386025-6792-46c9-a97e-c15a626705d3}">
 		<property name="length">
-			<value>114</value>
+			<value>123.97827083333334</value>
 		</property>
 		<property name="timelockedOffset">
 			<value>7.5</value>
@@ -171,7 +176,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>114</value>
+			<value>123.97827083333334</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{8e15ceaf-336b-40cf-bc20-0923bf870715}</destination>
@@ -284,7 +289,7 @@
 	</object>
 	<object class="AutomationPoint" id="{5fc69eeb-87df-485e-8262-53881036d357}">
 		<property name="position">
-			<value>114</value>
+			<value>116</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -295,7 +300,7 @@
 	</object>
 	<object class="AutomationPoint" id="{c5323f74-8147-4794-82d7-c4816a7bdcc8}">
 		<property name="position">
-			<value>114</value>
+			<value>123.97827083333334</value>
 		</property>
 		<property name="value">
 			<value>0</value>

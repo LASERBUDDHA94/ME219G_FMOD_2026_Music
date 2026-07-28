@@ -7,6 +7,10 @@
 		<property name="name">
 			<value>SFX</value>
 		</property>
+		<relationship name="masters">
+			<destination>{6803010b-461b-4314-90ab-26ae0426258f}</destination>
+			<destination>{8baf7cb2-37f2-4a6e-a6bd-33eadbe98e5b}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{df649466-239d-41a9-872e-9d3cec34b450}</destination>
 		</relationship>

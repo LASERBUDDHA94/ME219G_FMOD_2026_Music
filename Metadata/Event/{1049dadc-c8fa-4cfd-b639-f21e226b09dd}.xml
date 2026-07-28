@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{1049dadc-c8fa-4cfd-b639-f21e226b09dd}">
+		<property name="note">
+			<value>Themet för Zone 1.
+
+Parametern Layer ändras till 1 när spelaren tar sig till högra sidan av zonen. EQ ändras likt ett lowpass filter för Main-spåret och volymen höjs för Melody-spåret.
+
+När spelaren sedan går in i Zone 2 så sätts FadeOut-parametern till 1 och musiken fade:ar ut. Denna parameter finns med på de flesta "World-events" och används på samma sätt.</value>
+		</property>
 		<property name="color">
 			<value>Purple</value>
 		</property>

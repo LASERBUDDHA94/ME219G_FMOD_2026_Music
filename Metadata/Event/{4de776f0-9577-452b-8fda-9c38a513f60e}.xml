@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{4de776f0-9577-452b-8fda-9c38a513f60e}">
+		<property name="note">
+			<value>Första themet för Zone 4.
+
+Musiken i Zone 4 bygger inte på loopande avancerande themes utan mer som stingers som är avsedda för specifika stunder i utforskandet av zonen. Dessa triggas med interacts med objekt samt triggerlådor.</value>
+		</property>
 		<property name="color">
 			<value>Purple</value>
 		</property>

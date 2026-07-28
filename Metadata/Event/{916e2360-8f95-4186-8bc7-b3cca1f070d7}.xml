@@ -2,7 +2,8 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{916e2360-8f95-4186-8bc7-b3cca1f070d7}">
 		<property name="note">
-			<value>Den här stingern triggar ett snapshot som duckar allt i mixerns Music Themes-grupp medan gameoverstingern händer</value>
+			<value>GameOver-stinger som triggar ett snapshot (GameOverFade) som duckar allt i mixerns Music Themes-grupp 
+</value>
 		</property>
 		<property name="color">
 			<value>Purple</value>
@@ -63,7 +64,7 @@
 			<destination>{e00bb9ea-09ff-4e98-b990-2d527651eea0}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0d701ae7-c4e0-424c-aa96-fccddccd5f44}</destination>
+			<destination>{3fa144ae-c6f3-4987-9ae6-1c05a0e6c19e}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{e546dc6f-4b9c-4acb-86dd-8506f1dcfa8b}" />

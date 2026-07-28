@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{72c5e9d8-8a1f-4150-9b7e-945ddaa6b695}">
+		<property name="note">
+			<value>Themet för Zone 2 och 3.
+
+När spelaren utforskar Zone 2 så loopas den första delen av detta theme. Men så fort spelaren går in i Zone 3 så sätts Progression-parametern till 1 och kompositionen går vidare med hjälp av en transition region med condition "Progression 1-10 = true"
+
+Trummor tillkommer men themet stannar i en liknande loop tills spelaren går upp med hissen och Progression-parametern ökar. Då går themet vidare till ett mer triumferande avslut.
+
+Stannar man kvar så lämnas man med ensliga körer som loopar i oändlighet</value>
+		</property>
 		<property name="color">
 			<value>Purple</value>
 		</property>

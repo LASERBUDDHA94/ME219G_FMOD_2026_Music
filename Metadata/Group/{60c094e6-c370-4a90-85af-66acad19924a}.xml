@@ -7,6 +7,10 @@
 		<property name="name">
 			<value>Music</value>
 		</property>
+		<relationship name="masters">
+			<destination>{8baf7cb2-37f2-4a6e-a6bd-33eadbe98e5b}</destination>
+			<destination>{180ce474-e8a7-4adf-b684-b9c4ff83aaab}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{95977ecf-c068-45e1-b6a5-dcbb8dcbfd6a}</destination>
 		</relationship>
